@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "152306998306",
+    "project_id": "btechlrc-ux3129",
+    "storage_bucket": "btechlrc-ux3129.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152306998306:android:8cbf8b8fb9b5e4c67b3e7b",
+        "android_client_info": {
+          "package_name": "com.mycompany.nulrc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNRrk2xF85k14YsSo34u4XY5B0-7amPsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

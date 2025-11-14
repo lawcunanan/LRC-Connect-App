@@ -1,0 +1,408 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "material",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "ma_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "transaction",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "tr_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_usID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_type",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_format",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "library",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "li_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "li_name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "material",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "ma_mtID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_shID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_caID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_copyright",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "faqs",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "fa_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fa_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fa_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "transaction",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "tr_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_usID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_type",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_format",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_maID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_coID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_drID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_qr",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "tr_useDate",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "material",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "ma_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ma_qr",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "discussionrooms",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "dr_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "dr_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "dr_name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "computers",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "co_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "co_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "co_name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "report",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "re_usID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "re_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "re_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "re_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "logs",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "lo_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "lo_usID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "lo_type",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "lo_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "logs",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "lo_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "lo_type",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "lo_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "lo_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "news_announcements",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "na_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "na_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "na_category",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "na_type",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "na_visibility",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "na_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "audittrail",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "au_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "au_actionType",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "au_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "library",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "li_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "li_createdAt",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "shelves",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "sh_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "sh_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "sh_name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "materialType",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "mt_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "mt_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "mt_name",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "category",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "ca_liID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ca_status",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ca_name",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "fcm_tokens",
+      "fieldPath": "fcm_token",
+      "indexes": [
+        {
+          "order": "ASCENDING",
+          "queryScope": "COLLECTION_GROUP"
+        }
+      ]
+    }
+  ]
+}
